@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Labyrinth — 24 levels, 4 worlds, 6 hunters, 5 traps, 8 power-ups, 12 achievements</title>
+<meta name="description" content="Neon Labyrinth: a complete maze game with 24 levels across 4 worlds, 6 hunter types with distinct AI, 5 trap types, 8 power-ups, 12 achievements, locked doors and keys, a minimap that fills as you explore, and every run timed, scored and star-rated. Mazes grow from 15x11 to 31x23.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05070d; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Neon Labyrinth: explore the maze, collect every key to unseal the exit, dodge hunters and traps, and reach the portal before par time"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript>Neon Labyrinth needs JavaScript: 24 levels, 4 worlds, 6 hunters, 5 traps, 8 power-ups, 12 achievements.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
